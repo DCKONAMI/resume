@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Resume - Odjidja Daniel Osakonor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Trirong&family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navimenu1">
+    <nav class="navmenu">
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="Resume.html">RESUME</a></li>
+        <li><a href="projects.html">PROJECTS</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="resume-section">
+    <h1 class="resume-title">Resume</h1>
+
+    <section class="resume-block">
+      <h2>Personal Information</h2>
+      <p><strong>Name:</strong> Odjidja Daniel Osakonor</p>
+      <p><strong>Email:</strong> <a href="mailto:danosark@gmail.com">dancurrency449@gmail.com</a></p>
+      <p><strong>Phone:</strong> +233 547 508 076</p>
+      <p><strong>Location:</strong> Ghana</p>
+    </section>
+
+    <section class="resume-block">
+      <h2>Education</h2>
+      <ul>
+        <li><strong>HND in Information Technology</strong> – [Tamale Technical UNiversity], [2024]</li>
+        <li><strong>WASSCE</strong> – [Akro Secondary Technical Senior High], [2018]</li>
+      </ul>
+    </section>
+
+    <section class="resume-block">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>Web Design (HTML, CSS, JavaScript)</li>
+        <li>Responsive Development</li>
+        <li>Networking & IT Support</li>
+      </ul>
+    </section>
+
+    <section class="resume-block">
+      <h2>Experience</h2>
+      <ul>
+        <li><strong>Intern – IT Department</strong> – [Huawei ghana], [2022]<br />
+          Assisted in maintaining and troubeshooting broad band routers and servers. 
+        </li>
+        <li><strong>Freelance Web Designer</strong> – Ongoing<br />
+          Designing personal and business websites for clients.
+        </li>
+      </ul>
+    </section>
+
+    <section class="resume-block">
+      <h2>Certifications</h2>
+      <ul>
+        <li> basic computing and office suite – GKGCM-Akosombo</li>
+        
+      </ul>
+    </section>
+  </main>
+
+
+
+   <div class="download-resume">
+      <button onclick="downloadPDF()">📄 Download Resume as PDF</button>
+    </div>
+  </section>
+
+  <script>
+    function downloadPDF() {
+      const originalTitle = document.title;
+      document.title = "Resume_ODJIDJA_DANIEL";
+      window.print(); // triggers browser print/download
+      document.title = originalTitle;
+    }
+  </script>
+  <footer class="footer-card">
+    <div class="foot">
+      <h2>This Resume Page Is Under Development</h2>
+      <h5>&copy; 2025</h5>
+      <a href="#" class="sometext">DANOSARK.IT</a>
+
+      <div class="social-icon">
+        <a href="#" class="fa fa-facebook"></a>
+        <a href="#" class="fa fa-twitter"></a>
+        <a href="#" class="fa fa-telegram"></a>
+        <a href="#" class="fa fa-linkedin"></a>
+        <a href="#" class="fa fa-instagram"></a>
+      </div>
+    </div>
+  </footer>
+
+   
+</body>
+</html>
